@@ -32,6 +32,7 @@ Contains models for renewable energy generation technologies and energy storage 
 - Wind + Battery hybrid plants
 - PV + Wind + Battery configurations
 - Hybrid plant control strategies
+- **EPRI PV-BESS Hybrid Models** (included as submodule from EPRI repository)
 
 ### 02_Conventional_Generation
 Traditional power generation technologies and their control systems.
@@ -179,6 +180,31 @@ Comprehensive documentation and user guides.
 - Mathematical formulations
 - Implementation details
 - Literature references
+
+## External Model Integration
+
+### EPRI PV-BESS Hybrid Models
+
+This repository includes the EPRI PV-BESS Hybrid models as a git submodule, providing:
+
+- **PowerSuite Model Files:** Complete PV-BESS hybrid power plant models
+- **User Documentation:** Comprehensive user manual and setup guides  
+- **Third-party Dependencies:** Software requirements and compatibility information
+- **Automatic Updates:** Ability to pull latest updates from EPRI repository
+
+**Location:** `01_Renewable_Energy_Sources/Hybrid_Power_Plants/EPRI_PV_BESS_Hybrid/`
+
+**Update Management:** 
+- Use the automated script: `scripts/update_epri_submodule.ps1`
+- Manual updates: See `01_Renewable_Energy_Sources/Hybrid_Power_Plants/README_SUBMODULE_MANAGEMENT.md`
+
+### Benefits of Submodule Approach
+
+1. **Version Control:** Track exact versions of external models
+2. **Update Management:** Easy integration of upstream improvements
+3. **Attribution:** Clear source attribution and licensing compliance
+4. **Organization:** External models organized within DNV structure
+5. **Stability:** Choose when to update vs. automatic breaking changes
 
 ## Usage Guidelines
 
