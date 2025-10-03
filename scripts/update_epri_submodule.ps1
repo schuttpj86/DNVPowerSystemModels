@@ -68,7 +68,7 @@ try {
                 git commit -m $commitMessage
                 
                 if ($LASTEXITCODE -eq 0) {
-                    Write-Host "`n✓ Submodule updated successfully!" -ForegroundColor Green
+                    Write-Host "`n[Success] Submodule updated successfully!" -ForegroundColor Green
                     Write-Host "New version: $($latestCommit.Substring(0,8)) ($latestDate)" -ForegroundColor Green
                 } else {
                     Write-Host "Warning: Submodule updated but failed to commit to main repository." -ForegroundColor Yellow
@@ -83,7 +83,7 @@ try {
             Pop-Location
         }
     } else {
-        Write-Host "✓ No updates available. Submodule is up to date." -ForegroundColor Green
+        Write-Host "[Success] No updates available. Submodule is up to date." -ForegroundColor Green
         Pop-Location
     }
     
