@@ -1,0 +1,3 @@
+[submodule "01_Renewable_Energy_Sources/Hybrid_Power_Plants/EPRI_PV_BESS_Hybrid"]
+	path = 01_Renewable_Energy_Sources/Hybrid_Power_Plants/EPRI_PV_BESS_Hybrid
+	url = https://github.com/epri-dev/PV-BESS-Hybrid.git
